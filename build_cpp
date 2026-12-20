@@ -1,0 +1,5 @@
+#!/bin/bash
+
+CC=/opt/homebrew/bin/g++-15
+CPP=/usr/bin/clang++ 
+$CPP -std=c++17 -Wextra -Wall -Werror main.cpp -o main -I/opt/homebrew/opt/raylib/include -L/opt/homebrew/opt/raylib/lib -lraylib -framework CoreVideo -framework IOkit -framework Cocoa -framework GLUT -framework OpenGL 
