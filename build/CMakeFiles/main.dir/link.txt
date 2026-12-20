@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/main.dir/main.cpp.o -o main -F/Library/Developer/CommandLineTools/SDKs/MacOSX26.sdk/System/Library/Frameworks  -Wl,-rpath,/opt/homebrew/lib /opt/homebrew/lib/libraylib.6.0.0.dylib -framework IOkit -framework Cocoa -framework OpenGL -framework OpenGL

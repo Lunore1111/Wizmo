@@ -1,0 +1,3 @@
+/Users/lu/raylib/wizmo/build/CMakeFiles/main.dir
+/Users/lu/raylib/wizmo/build/CMakeFiles/edit_cache.dir
+/Users/lu/raylib/wizmo/build/CMakeFiles/rebuild_cache.dir
